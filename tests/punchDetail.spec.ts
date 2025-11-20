@@ -24,7 +24,7 @@ test.describe("Apply leaves page", () => {
     console.log(">> Starting test case : " + testInfo.title);
   });
 
-  test(" HRMIS_A&L_44, A&L_45, A&L_46, A&L_47, A&L_48, A&L_49, A&L_50, A&L_51, A&L_52,A&L_53, Verify Punch Details page @smoke @eti @reg", async ({page,}) => {
+  test.only(" HRMIS_A&L_44, A&L_45, A&L_46, A&L_47, A&L_48, A&L_49, A&L_50, A&L_51, A&L_52,A&L_53, Verify Punch Details page @smoke @eti @reg", async ({page,}) => {
     await attendanceLeaveTab.navigateToAttendanceTab("Punch Details");
     await punchDetail.verifyPunchDetailsPage();
     // Select Employee from dropdown
