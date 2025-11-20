@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","25529","HRMIS_A&L_44, A&L_45, A&L_46, A&L_47, A&L_48, A&L_49, A&L_50, A&L_51, A&L_52,A&L_53, Verify Punch Details page @smoke @eti @reg","chromium","Thu Nov 20 13:26:35 IST 2025","passed","Thu Nov 20 13:27:01 IST 2025","Apply leaves page","punchDetail.spec.ts","",""
