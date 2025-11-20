@@ -1,0 +1,43 @@
+>> Starting test case :  HRMIS_A&L_44, A&L_45, A&L_46, A&L_47, A&L_48, A&L_49, A&L_50, A&L_51, A&L_52,A&L_53, Verify Punch Details page @smoke @eti @reg
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 1Weekend Off
+Elon Mask Data is: 2Un-Paid Leave
+Elon Mask Data is: 3Un-Paid Leave
+Elon Mask Data is: 4Privilege Leave
+Elon Mask Data is: 5Un-Paid Leave
+Elon Mask Data is: 6Un-Paid Leave
+Elon Mask Data is: 7Un-Paid Leave
+Elon Mask Data is: 8Weekend Off
+Elon Mask Data is: 9Weekend Off
+Elon Mask Data is: 10Absent
+Elon Mask Data is: 11Un-Paid Leave
+Elon Mask Data is: 12Un-Paid Leave
+Elon Mask Data is: 13Un-Paid Leave
+Elon Mask Data is: 14Un-Paid Leave
+Elon Mask Data is: 15Un-Paid Leave
+Elon Mask Data is: 16Weekend Off
+Elon Mask Data is: 17Un-Paid Leave
+Elon Mask Data is: 18Un-Paid Leave
+Elon Mask Data is: 19Un-Paid Leave
+Elon Mask Data is: 20Un-Paid Leave
+Elon Mask Data is: 21
+Elon Mask Data is: 22Weekend Off
+Elon Mask Data is: 23Weekend Off
+Elon Mask Data is: 24
+Elon Mask Data is: 25
+Elon Mask Data is: 26
+Elon Mask Data is: 27
+Elon Mask Data is: 28
+Elon Mask Data is: 29Weekend Off
+Elon Mask Data is: 30Weekend Off
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 
+Elon Mask Data is: 

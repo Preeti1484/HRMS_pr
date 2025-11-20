@@ -21,7 +21,7 @@ let helper: Helper
 
 let projectName: string;
 let projectButton: any;
-test.describe.serial("Project TeamFlow Project List", () => {
+test.describe.serial.only("Project TeamFlow Project List", () => {
     test.beforeEach(async ({ page }) => {
         const loginPage = new LoginPage(page)
         await loginPage.validLogin(testData.SuperUser.UserEmail, testData.SuperUser.UserPassword)
